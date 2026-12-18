@@ -8,7 +8,7 @@ To start the test you need to download and build Renode according to the {doc}`.
 
 The test suite is using [Robot Framework](https://robotframework.org/) and can be run with a single script.
 
-To create your own Zephyr binaries to be tested, you need to follow [Zephyr's Getting Started Guide](https://docs.zephyrproject.org/latest/getting_started/index.html).
+To create your own Zephyr binaries to be tested, you need to follow [Zephyr's Getting Started Guide](https://docs.zephyrproject.org/latest/develop/getting_started/index.html).
 
 The tests require two Zephyr ELF files built from the `zephyr/samples/net/gptp` sample, targeting the `sam_e70_xplained` board.
 
